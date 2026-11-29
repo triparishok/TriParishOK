@@ -42,20 +42,6 @@ items:
     action: contact-page
   - enabled: true
     featured: false
-    label: Special Mass
-    title: Thanksgiving Mass
-    detail: "Thanksgiving Mass will be Wednesday November 25th, 6:30pm, at St. Ann's
-      in Elgin. "
-    parishes:
-      - tri-parish
-    start_date: 2026-11-20
-    end_date: 2026-11-25
-    affects_schedule: true
-    calendar:
-      enabled: false
-    action: none
-  - enabled: true
-    featured: false
     label: Faith Formation
     title: "American Martyr: Watch at Home"
     detail: >-
@@ -81,26 +67,18 @@ items:
     action_url: https://app.emberstreaming.com/films/rother
   - enabled: true
     featured: false
-    label: Office Notice
-    title: Book of the Names of the Dead
-    detail: >-
-      Christian communities remember the names of their dead, in prayers of
-      intercession, and on anniversaries.
-
-
-      The names of those who are called saints are chanted in litany as we
-      approach Baptism and other central moments in the life of the Church.
-      Especially in November, from All Saints Day until Thanksgiving, many
-      parishes give a place of special honor in their church to the book
-      containing the names of the dead.
-
-
-      At our Parishes you may write the names of those you wish to remember in
-      this special book at the back of each church.
+    label: Current Need
+    title: A Very Giving Christmas
+    detail: Catholic Charities has provided St. Ann's High School Religious
+      Education Program with a wish list for families in need. Please take a
+      requested gift tag, posted in the Parish Hall. After you have purchased
+      item, please return it with gift tag taped to the gift by Sunday December
+      11. Gifts may also be dropped of at the Parish Office. Thank you for your
+      support.
     parishes:
-      - tri-parish
-    start_date: 2026-10-17
-    end_date: 2026-11-26
+      - st-ann
+    start_date: 2026-11-28
+    end_date: 2026-12-11
     affects_schedule: false
     calendar:
       enabled: false
@@ -144,4 +122,22 @@ items:
       enabled: true
       start: 2026-12-10T00:30:00Z
       location: St. Ann's
+    action: none
+  - enabled: true
+    featured: false
+    label: Faith Formation
+    title: Daughters of St. Ann Meeting
+    detail: All ladies of the parish are invited to join the Daughters of St. Ann
+      for their meeting on Thursday, December 3, at 6:30pm in the Parish Hall.
+      Come enjoy an evening of faith and fellowship. We look forward to seeing
+      you there!
+    parishes:
+      - st-ann
+    start_date: 2026-11-28
+    end_date: 2026-12-03
+    affects_schedule: false
+    calendar:
+      enabled: true
+      start: 2026-12-03T18:30:00Z
+      location: St. Ann Parish Hall
     action: none
