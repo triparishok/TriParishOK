@@ -1,14 +1,16 @@
 current:
-  date: November 29, 2026
+  date: December 6, 2026
   pages: 2 pages
   page_images:
-    - src: /bulletins/november29bulletin2026.png
-      alt: Page 1 of the Nov 29, 2026 tri-parish bulletin
-    - src: /bulletins/november29bulletin2026-2.png
-      alt: Page 2 of the Nov 29, 2026 tri-parish bulletin
-  accessibility_note: The bulletin is provided as page images. Tap any page or
-    choose Open Full Size to zoom. Choose Download Page Image to save it; on
-    iPhone, the Share button can also save or print. Key notices and Father’s
-    latest reflection are also listed as regular web text.
-source_note: Schedules may change for Holy Days, funerals, weather, and special
-  events. Check current parish notices before traveling.
+    - src: /bulletins/december6bulletin2026.png
+      alt: Page 1 of the Dec 6, 2026 tri-parish bulletin
+    - src: /bulletins/december6bulletin2026-2.png
+      alt: Page 2 of the Dec 6, 2026 tri-parish bulletin
+  accessibility_note: >-
+    The bulletin is provided as page images. Tap any page or choose Open Full
+    Size to zoom. Choose Download Page Image to save it; on iPhone, the Share
+    button can also save or print. Key notices and Father’s latest reflection
+    are also listed as regular web text.
+source_note: >-
+  Schedules may change for Holy Days, funerals, weather, and special events.
+  Check current parish notices before traveling.
