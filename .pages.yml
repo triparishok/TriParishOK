@@ -159,7 +159,7 @@ content:
                 label: Notice Details
                 type: rich-text
                 required: true
-                description: "Write one or two clear sentences. Use the toolbar for italics, bold text, or a helpful link."
+                description: "Use paragraphs and the toolbar for bold text, links, and lists. For featured schedules, nest dates under their event and avoid divider lines between entries. Bold the complete time with the toolbar rather than typing asterisks. A bold UPDATED: label in a featured notice appears gold."
                 options:
                   format: markdown
                   switcher: false

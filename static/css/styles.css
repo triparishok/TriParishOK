@@ -6498,8 +6498,12 @@ img {
 .advent-schedule h3 { color: var(--ivory); font-size: 2.7rem; font-weight: 400; margin: 1rem 0; }
 .advent-schedule .cms-rich-text { font-size: 1rem; color: #eee9df; }
 .advent-schedule .cms-rich-text > p:first-child { color: var(--gold); margin-top: 0; }
-.advent-schedule .cms-rich-text ul { list-style: none; padding: 0; margin: 1.8rem 0; }
-.advent-schedule .cms-rich-text li { padding: 1rem 0; border-top: 1px solid #455365; }
+/* Keep CMS loose lists and nested dates compact; separators belong to sections. */
+.advent-schedule .cms-rich-text ul { list-style: none; padding: 0; margin: 1rem 0; }
+.advent-schedule .cms-rich-text li { padding: .3rem 0; border: 0; }
+.advent-schedule .cms-rich-text li > p { margin: 0; }
+.advent-schedule .cms-rich-text li > ul { list-style: disc; padding-left: 1.3rem; margin: .4rem 0 .2rem; }
+.advent-schedule .cms-rich-text .featured-update-label { color: #D0B27A; }
 .advent-schedule .card-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.5rem; }
 .advent-schedule .button-secondary { background: transparent; color: var(--ivory); border-color: var(--gold); }
 .advent-schedule .button-primary { background: var(--gold); color: var(--navy); }

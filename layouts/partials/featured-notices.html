@@ -42,7 +42,10 @@
       <h3>Be with Him.</h3>
     </div>
     <div class="advent-schedule-copy">
-      <div class="cms-rich-text">{{ .detail | markdownify }}</div>
+      {{/* Pages CMS may put the colon inside or outside the bold UPDATED label. */}}
+      {{ $detail := .detail | markdownify }}
+      {{ $detail = replaceRE `<strong>UPDATED(?::</strong>|</strong>:)` `<strong class="featured-update-label">UPDATED:</strong>` $detail }}
+      <div class="cms-rich-text">{{ $detail | safeHTML }}</div>
       <div class="card-actions">
         {{ if $page.IsHome }}
           <a class="button button-primary" href="{{ "mass-confession/" | relURL }}">Mass & Adoration Information</a>
