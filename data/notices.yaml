@@ -46,33 +46,6 @@ items:
     action: contact-page
   - enabled: true
     featured: false
-    label: Faith Formation
-    title: "American Martyr: Watch at Home"
-    detail: >-
-      **American Martyr: Watch at Home**
-
-
-      Discover the inspiring story of Blessed Stanley Rother, the Oklahoma
-      priest and martyr who faithfully served his people in Guatemala.
-
-
-      *American Martyr: The Stanley Rother Story* is available for at-home
-      rental **November 23–29 only**, during Thanksgiving week. Gather your
-      family and experience this powerful witness to faith and courage.
-    parishes:
-      - tri-parish
-    start_date: 2026-11-24
-    end_date: 2026-11-29
-    affects_schedule: false
-    calendar:
-      enabled: false
-      start: ""
-      end: ""
-    action: custom
-    action_text: Rent & Watch the Film
-    action_url: https://app.emberstreaming.com/films/rother
-  - enabled: true
-    featured: false
     label: Current Need
     title: A Very Giving Christmas
     detail: >-
@@ -116,7 +89,7 @@ items:
       enabled: false
       start: ""
       end: ""
-    action: none
+    action: bulletin
   - enabled: true
     featured: false
     label: Special Mass
@@ -154,4 +127,25 @@ items:
       start: 2026-12-03T18:30:00Z
       end: ""
       location: St. Ann Parish Hall
+    action: none
+  - enabled: true
+    featured: false
+    label: Parish Event
+    title: "**CHRISTMAS POTLUCK DINNER**"
+    detail: >-
+      Please join us for a Christmas Potluck Dinner on December 20th at 11:45
+      am. Bring your favorite dish to share and enjoy an afternoon of delicious
+      food, fellowship, and Christmas cheer. Everyone is welcome!
+
+
+      We look forward to celebrating this special season together!
+    parishes:
+      - tri-parish
+    start_date: 2026-12-03
+    end_date: 2026-12-20
+    affects_schedule: false
+    calendar:
+      enabled: true
+      start: 2026-12-20T23:45:00Z
+      end: 2026-12-20T13:00:00Z
     action: none
