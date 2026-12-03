@@ -14,18 +14,20 @@ items:
       Saturday**, followed by Adoration.
 
 
-      - **Monday, Tuesday, Wednesday, Friday & Saturday:** St. Ann, Elgin.
+      - **Monday, Tuesday, Wednesday, Friday &amp; Saturday:** St. Ann, Elgin.
 
       - **Thursday:** Our Lady of Perpetual Help, Sterling.
 
 
-      **Advent dates to remember**
+      **UPDATED**: **Advent dates to remember**
 
 
       - **Immaculate Conception of the Blessed Virgin Mary — Holy Day of
-      Obligation:** Monday, December 7 vigil at **6:30 PM in Sterling**.
-      Tuesday, December 8: **8:30 AM & 7:00 PM in Elgin; 4:30 PM in Sterling**.
-
+      Obligation:** 
+        - Monday, December 7: **6:00 PM in Elgin**. 
+        - Tuesday, December 8: **8:30 AM** in **Elgin** 
+        - Tuesday, December 8: **4:00 PM** in **Apache** 
+        - Tuesday, December 8: 5**:30 PM** in **Sterling**
       - **Wednesday, December 9:** Advent Penance Rite at **6:30 PM at St.
       Ann**.
 
@@ -39,6 +41,8 @@ items:
     affects_schedule: true
     calendar:
       enabled: false
+      start: ""
+      end: ""
     action: contact-page
   - enabled: true
     featured: false
@@ -62,6 +66,8 @@ items:
     affects_schedule: false
     calendar:
       enabled: false
+      start: ""
+      end: ""
     action: custom
     action_text: Rent & Watch the Film
     action_url: https://app.emberstreaming.com/films/rother
@@ -69,12 +75,12 @@ items:
     featured: false
     label: Current Need
     title: A Very Giving Christmas
-    detail: Catholic Charities has provided St. Ann's High School Religious
-      Education Program with a wish list for families in need. Please take a
-      requested gift tag, posted in the Parish Hall. After you have purchased
-      item, please return it with gift tag taped to the gift by Sunday December
-      11. Gifts may also be dropped of at the Parish Office. Thank you for your
-      support.
+    detail: >-
+      Catholic Charities has provided St. Ann's High School Religious Education
+      Program with a wish list for families in need. Please take a requested
+      gift tag, posted in the Parish Hall. After you have purchased item, please
+      return it with gift tag taped to the gift by Sunday December 11. Gifts may
+      also be dropped of at the Parish Office. Thank you for your support.
     parishes:
       - st-ann
     start_date: 2026-11-28
@@ -82,6 +88,8 @@ items:
     affects_schedule: false
     calendar:
       enabled: false
+      start: ""
+      end: ""
     action: none
   - enabled: true
     featured: false
@@ -106,13 +114,16 @@ items:
     affects_schedule: true
     calendar:
       enabled: false
+      start: ""
+      end: ""
     action: none
   - enabled: true
     featured: false
     label: Special Mass
     title: Advent Penance Rite
-    detail: Advent Penance Rite will be Wednesday, December 9 at 6:30 PM at St. Ann
-      in Elgin.
+    detail: >-
+      Advent Penance Rite will be Wednesday, December 9 at 6:30 PM at St. Ann in
+      Elgin.
     parishes:
       - tri-parish
     start_date: 2026-11-20
@@ -121,16 +132,18 @@ items:
     calendar:
       enabled: true
       start: 2026-12-10T00:30:00Z
+      end: ""
       location: St. Ann's
     action: none
   - enabled: true
     featured: false
     label: Faith Formation
     title: Daughters of St. Ann Meeting
-    detail: All ladies of the parish are invited to join the Daughters of St. Ann
-      for their meeting on Thursday, December 3, at 6:30pm in the Parish Hall.
-      Come enjoy an evening of faith and fellowship. We look forward to seeing
-      you there!
+    detail: >-
+      All ladies of the parish are invited to join the Daughters of St. Ann for
+      their meeting on Thursday, December 3, at 6:30pm in the Parish Hall. Come
+      enjoy an evening of faith and fellowship. We look forward to seeing you
+      there!
     parishes:
       - st-ann
     start_date: 2026-11-28
@@ -139,5 +152,6 @@ items:
     calendar:
       enabled: true
       start: 2026-12-03T18:30:00Z
+      end: ""
       location: St. Ann Parish Hall
     action: none
