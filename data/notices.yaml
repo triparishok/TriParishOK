@@ -95,18 +95,18 @@ items:
     featured: false
     label: Special Mass
     title: Immaculate Conception — Holy Day of Obligation
-    detail: >+
-      **Feast of the Immaculate Conception of the Blessed Virgin Mary — Holy Day
-      of Obligation, Tuesday, December 8.**
+    detail: >-
+      **UPDATED**: **Feast of the Immaculate Conception of the Blessed Virgin
+      Mary — Holy Day of Obligation, Tuesday, December 8.**
 
 
-      - **Monday, December 7 — Vigil Mass:** 6:30 PM at Our Lady of Perpetual
-      Help, Sterling.
+      - Monday, December 7: **6:00 PM in Elgin**.
 
-      - **Tuesday, December 8 — St. Ann, Elgin:** 8:30 AM and 7:00 PM.
+      - Tuesday, December 8: **8:30 AM** in **Elgin**
 
-      - **Tuesday, December 8 — Our Lady of Perpetual Help, Sterling:** 4:30 PM.
+      - Tuesday, December 8: **4:00 PM** in **Apache**
 
+      - Tuesday, December 8: **5:30 PM** in **Sterling**
     parishes:
       - tri-parish
     start_date: 2026-11-20
