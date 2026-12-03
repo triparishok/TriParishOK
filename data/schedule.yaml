@@ -1,90 +1,79 @@
-source_note: "These are the regular parish schedules. For Holy Days, funerals, weather, and special events, check Current Notices before traveling."
-
+source_note: >-
+  These are the regular parish schedules. For Holy Days, funerals, weather, and
+  special events, check Current Notices before traveling.
 mass:
-  - section: "weekend"
-    day: "Saturday Vigil"
-    time: "4:30 PM"
-    parish: "mother-of-sorrows"
-
-  - section: "weekend"
-    day: "Sunday"
-    time: "8:30 AM"
-    parish: "st-ann"
-
-  - section: "weekend"
-    day: "Sunday"
-    time: "10:30 AM"
-    parish: "olph"
-
-  - section: "weekday"
-    day: "Monday"
-    time: "8:30 AM"
-    parish: "st-ann"
-
-  - section: "weekday"
-    day: "Tuesday"
-    time: "4:30 PM"
-    parish: "mother-of-sorrows"
-
-  - section: "weekday"
-    day: "Wednesday"
-    time: "8:30 AM"
-    parish: "st-ann"
-
-  - section: "weekday"
-    day: "Thursday"
-    time: "8:30 AM"
-    parish: "olph"
-
-  - section: "weekday"
-    day: "Friday"
-    time: "8:30 AM"
-    parish: "st-ann"
-
-  - section: "weekday"
-    day: "First Saturday"
-    time: "8:30 AM"
-    parish: "st-ann"
-
+  - section: weekend
+    day: Saturday Vigil
+    time: 4:30 PM
+    parish: mother-of-sorrows
+  - section: weekend
+    day: Sunday
+    time: 8:30 AM
+    parish: st-ann
+  - section: weekend
+    day: Sunday
+    time: 10:30 AM
+    parish: olph
+  - section: weekday
+    day: Monday
+    time: 8:30 AM
+    parish: st-ann
+  - section: weekday
+    day: Tuesday
+    time: 8:30 AM
+    parish: st-ann
+  - section: weekday
+    day: Wednesday
+    time: 8:30 AM
+    parish: st-ann
+  - section: weekday
+    day: Thursday
+    time: 8:30 AM
+    parish: olph
+  - section: weekday
+    day: Friday
+    time: 8:30 AM
+    parish: st-ann
+  - section: weekday
+    day: Saturday
+    time: 8:30 AM
+    parish: st-ann
 confession:
-  - day: "First Friday"
-    time: "9:00 AM–10:00 AM"
-    parish: "st-ann"
-
-  - day: "Saturday"
-    time: "4:00 PM"
-    parish: "mother-of-sorrows"
-
-  - day: "Sunday"
-    time: "8:00 AM"
-    parish: "st-ann"
-
-  - day: "Sunday"
-    time: "After Mass"
-    parish: "olph"
-
+  - day: First Friday
+    time: 9:00 AM–10:00 AM
+    parish: st-ann
+  - day: Saturday
+    time: 4:00 PM
+    parish: mother-of-sorrows
+  - day: Sunday
+    time: 8:00 AM
+    parish: st-ann
+  - day: Sunday
+    time: After Mass
+    parish: olph
 adoration:
-  - day: "First Thursday"
-    time: "6:00 PM–7:00 PM"
-    parish: "olph"
-
-  - day: "Other Thursdays"
-    time: "6:00 PM–7:00 PM"
-    parish: "st-ann"
-
-  - day: "First Friday"
-    time: "9:00 AM–10:00 AM"
-    parish: "st-ann"
-
+  - day: First Thursday
+    time: 6:00 PM–7:00 PM
+    parish: olph
+  - day: Other Thursdays
+    time: 6:00 PM–7:00 PM
+    parish: st-ann
+  - day: First Friday
+    time: 9:00 AM–10:00 AM
+    parish: st-ann
+  - day: Monday, Tuesday, Wednesday, Friday
+    time: 09:00
+    parish: st-ann
+  - day: Thursday
+    time: 09:00
+    parish: olph
 rosary:
-  - day: "Saturday"
-    time: "4:00 PM"
-    parish: "mother-of-sorrows"
-
-  - day: "Sunday"
-    time: "8:00 AM"
-    parish: "st-ann"
-
-  - day: "Sunday"
-    time: "10:00 AM"
-    parish: "olph"
+  - day: Saturday
+    time: 4:00 PM
+    parish: mother-of-sorrows
+  - day: Sunday
+    time: 8:00 AM
+    parish: st-ann
+  - day: Sunday
+    time: 10:00 AM
+    parish: olph
