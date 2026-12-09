@@ -67,32 +67,6 @@ items:
   - enabled: true
     featured: false
     label: Special Mass
-    title: Immaculate Conception — Holy Day of Obligation
-    detail: >-
-      **UPDATED**: **Feast of the Immaculate Conception of the Blessed Virgin
-      Mary — Holy Day of Obligation, Tuesday, December 8.**
-
-
-      - Monday, December 7: **6:00 PM in Elgin**.
-
-      - Tuesday, December 8: **8:30 AM** in **Elgin**
-
-      - Tuesday, December 8: **4:00 PM** in **Apache**
-
-      - Tuesday, December 8: **5:30 PM** in **Sterling**
-    parishes:
-      - tri-parish
-    start_date: 2026-11-20
-    end_date: 2026-12-08
-    affects_schedule: true
-    calendar:
-      enabled: false
-      start: ""
-      end: ""
-    action: bulletin
-  - enabled: true
-    featured: false
-    label: Special Mass
     title: Advent Penance Rite
     detail: >-
       Advent Penance Rite will be Wednesday, December 9 at 6:30 PM at St. Ann in
@@ -107,26 +81,6 @@ items:
       start: 2026-12-10T00:30:00Z
       end: ""
       location: St. Ann's
-    action: none
-  - enabled: true
-    featured: false
-    label: Faith Formation
-    title: Daughters of St. Ann Meeting
-    detail: >-
-      All ladies of the parish are invited to join the Daughters of St. Ann for
-      their meeting on Thursday, December 3, at 6:30pm in the Parish Hall. Come
-      enjoy an evening of faith and fellowship. We look forward to seeing you
-      there!
-    parishes:
-      - st-ann
-    start_date: 2026-11-28
-    end_date: 2026-12-03
-    affects_schedule: false
-    calendar:
-      enabled: true
-      start: 2026-12-03T18:30:00Z
-      end: ""
-      location: St. Ann Parish Hall
     action: none
   - enabled: true
     featured: false
@@ -149,3 +103,18 @@ items:
       start: 2026-12-20T23:45:00Z
       end: 2026-12-20T13:00:00Z
     action: none
+  - enabled: true
+    featured: false
+    label: Schedule Change
+    title: No Mass Dec 9, 2026
+    detail: No Mass this morning at St Ann’s. Thank you.
+    parishes:
+      - tri-parish
+    start_date: 2026-12-09
+    end_date: 2026-12-09
+    affects_schedule: true
+    calendar:
+      enabled: false
+      start: ""
+      end: ""
+    action: call-office
