@@ -46,6 +46,21 @@ items:
     action: contact-page
   - enabled: true
     featured: false
+    label: Schedule Change
+    title: No Mass Dec 9, 2026
+    detail: No Mass this morning at St Ann’s. Thank you.
+    parishes:
+      - tri-parish
+    start_date: 2026-12-09
+    end_date: 2026-12-09
+    affects_schedule: true
+    calendar:
+      enabled: false
+      start: ""
+      end: ""
+    action: call-office
+  - enabled: true
+    featured: false
     label: Current Need
     title: A Very Giving Christmas
     detail: >-
@@ -103,18 +118,3 @@ items:
       start: 2026-12-20T23:45:00Z
       end: 2026-12-20T13:00:00Z
     action: none
-  - enabled: true
-    featured: false
-    label: Schedule Change
-    title: No Mass Dec 9, 2026
-    detail: No Mass this morning at St Ann’s. Thank you.
-    parishes:
-      - tri-parish
-    start_date: 2026-12-09
-    end_date: 2026-12-09
-    affects_schedule: true
-    calendar:
-      enabled: false
-      start: ""
-      end: ""
-    action: call-office
