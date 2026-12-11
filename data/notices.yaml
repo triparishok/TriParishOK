@@ -11,25 +11,12 @@ items:
 
       Prepare your heart for Christmas. Come and spend time with Our Lord in the
       Blessed Sacrament. During Advent, Mass is at **8:30 AM Monday through
-      Saturday**, followed by Adoration.
+      Saturday**, followed by **Adoration from 9:00 to 10:00 AM**.
 
 
       - **Monday, Tuesday, Wednesday, Friday &amp; Saturday:** St. Ann, Elgin.
 
       - **Thursday:** Our Lady of Perpetual Help, Sterling.
-
-
-      **UPDATED**: **Advent dates to remember**
-
-
-      - **Immaculate Conception of the Blessed Virgin Mary — Holy Day of
-      Obligation:** 
-        - Monday, December 7: **6:00 PM in Elgin**. 
-        - Tuesday, December 8: **8:30 AM** in **Elgin** 
-        - Tuesday, December 8: **4:00 PM** in **Apache** 
-        - Tuesday, December 8: **5:30 PM** in **Sterling**
-      - **Wednesday, December 9:** Advent Penance Rite at **6:30 PM at St.
-      Ann**.
 
 
       This Advent morning schedule takes precedence over the regular weekday
@@ -99,15 +86,38 @@ items:
     action: none
   - enabled: true
     featured: false
-    label: Parish Event
-    title: "**CHRISTMAS POTLUCK DINNER**"
+    label: Special Mass
+    title: Christmas Mass Schedule
     detail: >-
-      Please join us for a Christmas Potluck Dinner on December 20th at 11:45
-      am. Bring your favorite dish to share and enjoy an afternoon of delicious
-      food, fellowship, and Christmas cheer. Everyone is welcome!
+      **Christmas Eve, Thursday, December 24**
+
+      - **4:00 PM** at Our Lady of Perpetual Help, Sterling.
+
+      - **4:30 PM** at Mother of Sorrows, Apache.
+
+      - **7:00 PM** at St. Ann, Elgin.
 
 
-      We look forward to celebrating this special season together!
+      **Christmas Day, Friday, December 25**
+
+      - **8:30 AM** at St. Ann, Elgin.
+    parishes:
+      - tri-parish
+    start_date: 2026-12-10
+    end_date: 2026-12-25
+    affects_schedule: true
+    calendar:
+      enabled: false
+      start: ""
+      end: ""
+    action: bulletin
+  - enabled: true
+    featured: false
+    label: Parish Event
+    title: Christmas Potluck Dinner
+    detail: >-
+      Join us at **St. Ann in Elgin** on **Sunday, December 20 at 11:45 AM**.
+      Bring a favorite dish to share. Everyone is welcome!
     parishes:
       - tri-parish
     start_date: 2026-12-03
@@ -116,5 +126,22 @@ items:
     calendar:
       enabled: true
       start: 2026-12-20T17:45:00Z
+      end: ""
+      location: St. Ann Catholic Church, Elgin, OK
+    action: none
+  - enabled: true
+    featured: false
+    label: Office Notice
+    title: Christmas Parish Office Closure
+    detail: >-
+      The parish office will be closed **December 23 through January 3**.
+    parishes:
+      - tri-parish
+    start_date: 2026-12-10
+    end_date: 2027-01-03
+    affects_schedule: false
+    calendar:
+      enabled: false
+      start: ""
       end: ""
     action: none
