@@ -20,11 +20,12 @@ items:
 
 
       This Advent morning schedule takes precedence over the regular weekday
-      schedule. Check current notices for Holy Day and Christmas schedules.
+      schedule. **There is no 8:30 AM Mass on Thursday, December 24.** See the
+      Christmas Mass Schedule below for the vigil times.
     parishes:
       - tri-parish
     start_date: 2026-11-20
-    end_date: 2026-12-24
+    end_date: 2026-12-23
     affects_schedule: true
     calendar:
       enabled: false
@@ -91,6 +92,8 @@ items:
     detail: >-
       **Christmas Eve, Thursday, December 24**
 
+      There is **no 8:30 AM Mass** that morning.
+
       - **4:00 PM** at Our Lady of Perpetual Help, Sterling.
 
       - **4:30 PM** at Mother of Sorrows, Apache.
@@ -139,6 +142,23 @@ items:
       - tri-parish
     start_date: 2026-12-10
     end_date: 2027-01-03
+    affects_schedule: false
+    calendar:
+      enabled: false
+      start: ""
+      end: ""
+    action: none
+  - enabled: true
+    featured: false
+    label: Parish Update
+    title: Thank You for Your Angel Tree Generosity
+    detail: >-
+      Thank you to everyone who donated gifts for our Angel Tree. Your generosity
+      helped bring joy and Christmas blessings to families in our community.
+    parishes:
+      - tri-parish
+    start_date: 2026-12-16
+    end_date: 2026-12-27
     affects_schedule: false
     calendar:
       enabled: false
