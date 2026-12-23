@@ -1,7 +1,9 @@
 {{ define "main" }}
 
 {{ $featured := where (partial "active-notices.html" .) "featured" true }}
-{{ if $featured }}
+{{ if and (not (lt now (time "2026-12-24T17:00:00-06:00"))) (lt now (time "2027-01-11T00:00:00-06:00")) }}
+  {{ partial "christmas-greeting.html" . }}
+{{ else if $featured }}
   {{ partial "featured-notices.html" (dict "page" . "notices" $featured) }}
 {{ else }}
 <section class="hero home-hero">
