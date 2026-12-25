@@ -5,6 +5,11 @@ publishDate: 2026-12-16
 description: >-
   Father Deva shares his Christmas blessing and thanks the Tri-Parish community.
 draft: false
+featured_photo:
+  image: "/images/stories/christmas-2026/st-ann-nativity.webp"
+  alt: "The illuminated Nativity scene at St. Ann, with the infant Jesus in a manger, Mary, Joseph, a shepherd and animals beneath an angel."
+  caption: "The Nativity at St. Ann Catholic Church"
+  credit: "Photo by Ericka Beard"
 ---
 Dear Brothers and Sisters in Christ,
 

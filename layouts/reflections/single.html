@@ -11,6 +11,12 @@
   <div class="container reflection-article-inner">
     {{ with .Description }}<p class="reflection-intro">{{ . }}</p>{{ end }}
     <div class="reflection-body">
+      {{ with .Params.featured_photo }}
+        <figure class="reflection-featured-photo">
+          {{ partial "static-image.html" (dict "src" .image "alt" .alt "class" "reflection-featured-image") }}
+          <figcaption>{{ .caption }} <span>{{ .credit }}</span></figcaption>
+        </figure>
+      {{ end }}
       {{ .Content }}
     </div>
     <div class="reflection-actions">

@@ -1505,3 +1505,54 @@
   .christmas-actions { flex-direction: column; }
   .christmas-actions a { width: min(100%, 17rem); }
 }
+
+/* Seasonal documentary photograph; keep the approved greeting itself unchanged. */
+.christmas-sanctuary-photo {
+  max-width: 960px;
+  margin: clamp(1rem, 2.5vw, 2rem) auto;
+  padding: 0 clamp(1rem, 3vw, 2rem);
+}
+.christmas-sanctuary-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 0.6rem;
+}
+.christmas-sanctuary-photo figcaption,
+.reflection-featured-photo figcaption {
+  margin: 0.55rem 0 0;
+  color: var(--navy);
+  font: 600 0.88rem/1.5 system-ui, sans-serif;
+  text-align: center;
+}
+.christmas-sanctuary-photo figcaption span,
+.reflection-featured-photo figcaption span {
+  display: block;
+  font-weight: 400;
+  color: #5b6470;
+}
+.reflection-body:has(.reflection-featured-photo) { display: flow-root; }
+.reflection-featured-photo {
+  float: right;
+  width: 43%;
+  margin: 0 0 1rem 1.35rem;
+}
+.reflection-featured-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: center bottom;
+  border-radius: 0.6rem;
+}
+@media (max-width: 700px) {
+  .reflection-featured-photo {
+    float: none;
+    width: 100%;
+    margin: 0 0 1.25rem;
+  }
+}
