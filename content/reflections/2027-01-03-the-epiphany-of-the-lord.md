@@ -1,7 +1,7 @@
 ---
 title: "The Epiphany of the Lord"
 date: 2027-01-03
-publishDate: 2027-01-03T00:00:00-06:00
+publishDate: 2027-01-02T00:00:00-06:00
 description: >-
   Following the Light: The Journey of the Wise Men
 draft: false
