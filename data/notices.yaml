@@ -226,6 +226,40 @@ items:
   - enabled: true
     featured: false
     label: Parish Event
+    title: Diaper Shower for Molly and Garrett Frye
+    detail: >-
+      Join us for a diaper shower at St. Ann on **Sunday, January 10**, immediately after
+      Mass in the Parish Hall.
+    parishes:
+      - st-ann
+    start_date: 2026-12-29
+    end_date: 2027-01-10
+    affects_schedule: false
+    calendar:
+      enabled: false
+      start: ""
+      end: ""
+    action: none
+  - enabled: true
+    featured: false
+    label: Office Notice
+    title: Year-End Contribution Letters
+    detail: >-
+      If you would like a printed copy of your year-end contribution letter,
+      please call the Parish Office. A copy can be emailed or mailed to you.
+    parishes:
+      - tri-parish
+    start_date: 2026-12-29
+    end_date: ""
+    affects_schedule: false
+    calendar:
+      enabled: false
+      start: ""
+      end: ""
+    action: call-office
+  - enabled: true
+    featured: false
+    label: Parish Event
     title: Oklahoma Catholic Women's Conference
     detail: >-
       The Oklahoma Catholic Women's Conference will be held **January 16, 2027**
