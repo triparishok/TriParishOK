@@ -1,4 +1,37 @@
 items:
+  - enabled: true
+    featured: false
+    label: Schedule Change
+    title: No Mass on Saturday, January 2
+    detail: >-
+      **There will be no Mass on Saturday, January 2, 2027, at St. Ann in Elgin
+      (8:30 AM First Saturday Mass) or Mother of Sorrows in Apache (4:30 PM Vigil Mass).**
+
+
+      Fr. Deva and Deacon Tom will travel to Oklahoma City to attend the ordinations
+      at the Blessed Stanley Rother Shrine at 10 AM.
+
+
+      Please join us in prayer for Martin Francis Parizek, who will be ordained
+      to the priesthood, and Robert Blaschke, Rendon Chambers, Dominick Denney
+      and Henry Nguyen, who will be ordained to the transitional diaconate.
+      May God bless them as they begin their ordained ministry.
+
+
+      Sunday Mass on January 3 is at **8:30 AM at St. Ann, Elgin** and
+      **10:30 AM at Our Lady of Perpetual Help, Sterling**.
+    parishes:
+      - tri-parish
+    start_date: 2026-12-30
+    end_date: 2027-01-02
+    affects_schedule: true
+    calendar:
+      enabled: false
+      start: ""
+      end: ""
+    action: custom
+    action_text: Ordination Details
+    action_url: https://archokc.org/news/ordinations
   - enabled: false
     featured: true
     feature_heading: Make room for Our Lord this Advent.
