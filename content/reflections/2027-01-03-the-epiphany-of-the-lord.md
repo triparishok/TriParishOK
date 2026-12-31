@@ -5,6 +5,11 @@ publishDate: 2027-01-02T00:00:00-06:00
 description: >-
   Following the Light: The Journey of the Wise Men
 draft: false
+resource_download:
+  title: "Download the Home Blessing Guide (PDF)"
+  url: "faith-formation/epiphany-home-blessing-2027.pdf"
+  heading: "Blessing of the Home & Chalking the Door"
+  description: "Continue the celebration of Epiphany at home with blessed chalk and a simple prayer for your family. Print the illustrated guide for the traditional 2027 inscription and home blessing."
 ---
 *From the January 3 parish bulletin.*
 

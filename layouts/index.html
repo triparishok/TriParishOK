@@ -171,6 +171,9 @@
       </div>
       <div class="home-gospel-actions" aria-label="Father’s reflections and daily Scripture">
         <a class="button button-primary" href="{{ .RelPermalink }}">Read Father’s Full Reflection</a>
+        {{ with .Params.resource_download }}
+          <a class="button button-secondary" href="{{ .url | relURL }}">{{ .title }}</a>
+        {{ end }}
         <a class="button button-secondary" href="{{ "reflections/" | relURL }}">View All Reflections</a>
         <a class="button button-secondary" href="https://bible.usccb.org/daily-bible-reading">Read the Mass Readings</a>
       </div>

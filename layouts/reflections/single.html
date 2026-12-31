@@ -19,6 +19,13 @@
       {{ end }}
       {{ .Content }}
     </div>
+    {{ with .Params.resource_download }}
+      <div class="reflection-body">
+        <h2>{{ .heading }}</h2>
+        <p>{{ .description }}</p>
+        <p><a class="button button-secondary" href="{{ .url | relURL }}">{{ .title }}</a></p>
+      </div>
+    {{ end }}
     <div class="reflection-actions">
       <a class="button button-primary" href="{{ "reflections/" | relURL }}">View All Reflections</a>
       <a class="button button-secondary" href="https://bible.usccb.org/daily-bible-reading">Read the Mass Readings</a>
